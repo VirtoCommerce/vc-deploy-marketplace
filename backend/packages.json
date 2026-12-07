@@ -9,7 +9,7 @@
       "Modules": [
         {
           "Id": "VirtoCommerce.AI",
-          "BlobName": "VirtoCommerce.AI_3.1001.0-alpha.43-dev.zip"
+          "BlobName": "VirtoCommerce.AI_3.1001.0-pr-12-55af.zip"
         },
         {
           "Id": "VirtoCommerce.AIDocumentProcessing",
@@ -87,7 +87,7 @@
       "Modules": [
         {
           "Id": "VirtoCommerce.AdminAngularJs",
-          "Version": "3.1096.0"
+          "Version": "3.1102.0"
         },
         {
           "Id": "VirtoCommerce.AdminShell",
