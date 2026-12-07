@@ -86,7 +86,9 @@
       type: standalone
       hostname: vc-shell-storybook.govirto.com
       probePath: /
-      ingressPath: /  
+      ingressPath: /
+    app2:
+      enabled: false
   routes:
   - host: vcmp-dev-storefront.govirto.com
     root: B2B-store
