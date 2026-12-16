@@ -12,7 +12,6 @@
     config:
       ASPNETCORE_ENVIRONMENT: Production
       ASPNETCORE_FORWARDEDHEADERS_ENABLED: true
-      Authorization__AccessTokenLifeTime: "00:02:00" # temporary: RND-167 MCP refresh test, revert after
       AzureAd__ApplicationId: 86d04c35-143d-4d3c-aea2-8608e2186282
       AzureAd__Enabled: true
       AzureAd__Priority: 1
