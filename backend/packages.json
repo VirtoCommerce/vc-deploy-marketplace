@@ -8,6 +8,10 @@
       "Name": "AzureBlob",
       "Modules": [
         {
+          "Id": "VirtoCommerce.AI",
+          "BlobName": "VirtoCommerce.AI_3.1002.0.zip"
+        },
+        {
           "Id": "VirtoCommerce.AIDocumentProcessing",
           "BlobName": "VirtoCommerce.AIDocumentProcessing_3.1000.0-pr-11-cd33.zip"
         },
@@ -77,10 +81,6 @@
         "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
       ],
       "Modules": [
-        {
-          "Id": "VirtoCommerce.AI",
-          "Version": "3.1002.0"
-        },
         {
           "Id": "VirtoCommerce.AdminAngularJs",
           "Version": "3.1102.0"
