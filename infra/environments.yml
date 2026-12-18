@@ -20,7 +20,7 @@
       DOTNET_USE_POLLING_FILE_WATCHER: true
       FrontendSecurity__OrganizationMaintainerRole: org-maintainer
       IdentityOptions__User__MaxPasswordAge: 0
-      Marketplace__AiAssistantUrl: https://vcmp-dev-virto-oz.govirto.com
+      Marketplace__AiAssistantUrl: https://virtooz.govirto.com
       Marketplace__UseDefaultOffer: true
       Marketplace__d365__BaseUrl: https://virtmpd3657c7fdb808917f525aos.cloud.retail.dynamics.com
       Marketplace__d365__Tenant: 16d0ce93-4497-4fa4-89dd-bc2c74bdf65e
@@ -50,8 +50,6 @@
       Search__ElasticSearch8__Server: https://elasticsearch-vc03.govirto.com
       Search__OrderFullTextSearchEnabled: true
       Shipping__IsPickupEnabled: true
-      VirtoCommerce__AI__ChatbotUrl: https://vcmp-dev-virto-oz.govirto.com
-      VirtoCommerce__AI__Title: Virto OZ
       VirtoCommerce__ApplicationInsights__SamplingOptions__Processor: Fixed
       VirtoCommerce__ApplicationInsights__IgnoreSqlTelemetryOptions: null
       VirtoCommerce__LocalUploadFolderPath: /opt/virtocommerce/platform/wwwroot/cms-content
