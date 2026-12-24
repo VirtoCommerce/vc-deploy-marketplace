@@ -56,10 +56,6 @@
           "BlobName": "VirtoCommerce.CatalogQuality_3.1002.0-alpha.25.zip"
         },
         {
-          "Id": "VirtoCommerce.MarketplaceRegistration",
-          "BlobName": "VirtoCommerce.MarketplaceRegistration_3.1002.0-alpha.102.zip"
-        },
-        {
           "Id": "VirtoCommerce.MarketplaceQuote",
           "BlobName": "VirtoCommerce.MarketplaceQuote_3.1002.0.zip"
         },
@@ -70,6 +66,10 @@
         {
           "Id": "VirtoCommerce.MarketplaceReturn",
           "BlobName": "VirtoCommerce.MarketplaceReturn_3.1002.0-alpha.25.zip"
+        },
+        {
+          "Id": "VirtoCommerce.MarketplaceRegistration",
+          "BlobName": "VirtoCommerce.MarketplaceRegistration_3.1003.0-alpha.103.zip"
         }
       ],
       "Container": "packages",
