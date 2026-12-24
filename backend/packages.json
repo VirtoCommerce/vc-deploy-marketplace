@@ -36,10 +36,6 @@
           "BlobName": "VirtoCommerce.MarketplaceVendor_3.1004.0-alpha.1053.zip"
         },
         {
-          "Id": "VirtoCommerce.Import",
-          "BlobName": "VirtoCommerce.Import_3.1009.0-alpha.345.zip"
-        },
-        {
           "Id": "VirtoCommerce.CatalogQuality",
           "BlobName": "VirtoCommerce.CatalogQuality_3.1002.0-alpha.25.zip"
         },
@@ -70,6 +66,10 @@
         {
           "Id": "VirtoCommerce.MarketplaceCommunication",
           "BlobName": "VirtoCommerce.MarketplaceCommunication_3.1002.0.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Import",
+          "BlobName": "VirtoCommerce.Import_3.1010.0-alpha.347.zip"
         }
       ],
       "Container": "packages",
