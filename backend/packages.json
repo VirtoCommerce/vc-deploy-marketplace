@@ -28,10 +28,6 @@
           "BlobName": "VirtoCommerce.MarketplaceImport_3.1000.0-alpha.13-dev-34831782535-1.zip"
         },
         {
-          "Id": "VirtoCommerce.MarketplaceCommissions",
-          "BlobName": "VirtoCommerce.MarketplaceCommissions_3.1002.0-alpha.101.zip"
-        },
-        {
           "Id": "VirtoCommerce.Communication",
           "BlobName": "VirtoCommerce.Communication_3.1001.0.zip"
         },
@@ -70,6 +66,10 @@
         {
           "Id": "VirtoCommerce.MarketplaceReviews",
           "BlobName": "VirtoCommerce.MarketplaceReviews_3.1002.0.zip"
+        },
+        {
+          "Id": "VirtoCommerce.MarketplaceCommissions",
+          "BlobName": "VirtoCommerce.MarketplaceCommissions_3.1003.0-alpha.103.zip"
         }
       ],
       "Container": "packages",
